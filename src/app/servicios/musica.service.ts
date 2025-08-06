@@ -48,8 +48,8 @@ export class MusicaService{
         
       console.log("hola")
 
-      const client_id     = "8a6109247b8149bda5f1aa05c76ea782";
-      const client_secret = "f630cd9eb8d146f5a74ec228ecb59758"
+      const client_id     = "fc60f46828884a39bff15871c0fd4469";
+      const client_secret = "b48e03a6f1f04b65b0f4967ead522d1b"
       
   
     return this.http.get(`https://back-spoty.onrender.com/spotify/${ client_id }/${ client_secret }`)
